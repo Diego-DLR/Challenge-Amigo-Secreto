@@ -4,6 +4,8 @@ Aplicación web sencilla hecha con **HTML, CSS y JavaScript** para realizar sort
 
 Ingresa los nombres de los participantes, presiona un botón y deja que la app elija al ganador al azar 🎉.
 
+👉 **[Probar la aplicación aquí](https://diego-dlr.github.io/Challenge-Amigo-Secreto/)**
+
 ## ✨ Funcionalidades
 
 * ➕ Agregar participantes a una lista.
@@ -15,18 +17,19 @@ Ingresa los nombres de los participantes, presiona un botón y deja que la app e
 * ⚡ **HTML5**
 * 🎨 **CSS3**
 * 🧩 **JavaScript (ES6)**
-
+  
 ## 📂 Estructura
 
+```
 /sorteo-app
 │── index.html
 │── style.css
-│── app.js
+│── script.js
 │── README.md
 
 ## 🚀 Cómo usarlo
 
-1. Abre `index.html` en tu navegador.
+1. Abre `index.html` en tu navegador o visita el [demo en GitHub Pages](https://diego-dlr.github.io/Challenge-Amigo-Secreto/).
 2. Ingresa los nombres de los participantes.
 3. Presiona **"Sortear"**.
 4. El ganador aparecerá en pantalla 🎊.
