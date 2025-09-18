@@ -22,10 +22,12 @@ Ingresa los nombres de los participantes, presiona un botón y deja que la app e
 
 ```
 /sorteo-app
-│── index.html
-│── style.css
-│── script.js
-│── README.md
+│── index.html          # Interfaz principal
+│── style.css           # Estilos personalizados
+│── app.js              # Lógica del sorteo
+│── README.md           # Documentación
+│── /assets             # Imágenes, íconos y otros recursos
+```
 
 ## 🚀 Cómo usarlo
 
@@ -33,3 +35,4 @@ Ingresa los nombres de los participantes, presiona un botón y deja que la app e
 2. Ingresa los nombres de los participantes.
 3. Presiona **"Sortear"**.
 4. El ganador aparecerá en pantalla 🎊.
+
